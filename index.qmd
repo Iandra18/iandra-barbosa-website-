@@ -1,0 +1,107 @@
+---
+pagetitle: "Iandra Barbosa - MBA Portfolio"
+---
+
+::: hero
+**Iandra** [Barbosa]{.highlight}
+
+**MBA Candidate** \| Healthcare Operations Specialist \| Business Strategy
+
+Developing analytical skills to support structured and evidence-based decision-making.
+
+![](iandra.jpg){.avatar width="200" fig-alt="Professional headshot of Iandra Barbosa"}
+:::
+
+::: social-buttons
+[📄 Download Resume](#){.btn-primary} [🔗 LinkedIn Profile](https://www.linkedin.com/in/iandra-goncalves-barbosa-405191165){.btn-secondary target="_blank"} [✉️ Send Email](mailto:iandragbarbosa@gmail.com){.btn-secondary}
+:::
+
+## Welcome to My Professional Portfolio 👋
+
+I am an MBA student at University Canada West (anticipated June 2026) who has more than a decade of experience in clinical operations and healthcare. My professional environment was developed in the organised and controlled settings where there is a need to be compliant, organized and accountable. During my work experience in dentistry and clinic management, I acquired high efficiency of operations, leadership potential, and orientation to quality criteria.
+
+My MBA has created an interest in me in business analytics and business performance measurement. Despite most of my experience being in the area of healthcare operations, I am now developing analytical knowledge to learn how data can be used to inform strategic and operational decisions.
+
+I am especially inclined towards designed environments, such as non-business or controlled, where governance and explicit systems make their way through performance.
+------------------------------------------------------------------------
+
+## About Me
+
+### 🏥 Healthcare Operations Expert
+
+Specialized in clinical operations and practice coordination in organized, regulated environments where compliance, efficiency, and quality are non-negotiable.
+
+### 📊 Business Analytics & Strategy
+
+Currently pursuing advanced knowledge in business analytics and strategy measurement to drive evidence-based decisions in healthcare organizations.
+
+### 🌍 Multicultural Professional
+
+Trilingual professional with experience navigating both Brazilian and Canadian healthcare and business environments.
+
+------------------------------------------------------------------------
+
+## Education & Credentials
+
+### Master of Business Administration (MBA)
+
+**University Canada West** — Expected June 2026\
+Focus Areas: Organizational Strategy \| Business Analytics
+
+### Bachelor of Dentistry
+
+**Faculdade de Estudos Administrativos (FEAD)** — 2014\
+Minas Gerais, Brazil
+
+**Postgraduate Specializations:** Endodontics • Dental Prosthesis • Implant Prosthesis • Esthetic Dentistry
+
+------------------------------------------------------------------------
+
+## Professional Expertise
+
+| **Area** | **Skills** |
+|------------------------------------|------------------------------------|
+| 🏆 **Organization** | Attention to detail and meticulousness in process management |
+| ✅ **Compliance** | Experience in highly regulated, controlled environments |
+| 👥 **Leadership** | Team coordination and organizational effectiveness |
+| ⚙️ **Operations** | Process optimization and efficiency improvement |
+| 📊 **Analytics** | Data-driven decision-making for business strategy |
+
+------------------------------------------------------------------------
+
+## Core Competencies
+
+:::::::: skills-visual
+::: skill-item
+**Healthcare Operations** ▓▓▓▓▓▓▓▓▓░ 90%
+:::
+
+::: skill-item
+**Business Strategy** ▓▓▓▓▓▓▓░░░ 70%
+:::
+
+::: skill-item
+**Analytics & Data** ▓▓▓▓▓▓░░░░ 60%
+:::
+
+::: skill-item
+**Leadership & Management** ▓▓▓▓▓▓▓░░░ 70%
+:::
+
+::: skill-item
+**Regulatory Compliance** ▓▓▓▓▓▓▓▓▓░ 90%
+:::
+::::::::
+
+------------------------------------------------------------------------
+
+## Explore My Work 🎯
+
+::: nav-boxes
+-   [**Resume / CV**](resume.qmd) — Detailed professional background and key achievements
+-   [**Projects & Case Studies**](projects.qmd) — Real-world examples and MBA project work
+-   [**Skills & Certifications**](skills.qmd) — Core competencies and technical expertise
+-   [**Contact**](contact.qmd) — Get in touch and explore opportunities
+:::
+
+--

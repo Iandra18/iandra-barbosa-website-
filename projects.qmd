@@ -1,0 +1,65 @@
+---
+title: Projects & Case Studies
+---
+
+## MBA Projects 
+
+### Business Analytics & Strategy Projects
+
+As part of my MBA program at University Canada West, I have been exposed to various business strategy and analytics projects including:
+
+- **📊 Organizational Strategy Analysis** - Strategic planning and implementation frameworks
+- **📈 Business Performance Measurement** - Key metrics and KPI development for healthcare organizations
+- **💡 Data-Driven Decision Making** - Using analytics to inform operational and strategic decisions
+- **🏥 Healthcare Operations Optimization** - Applying business principles to healthcare delivery
+
+---
+
+## Healthcare Operations Case Studies 
+
+### Clinical Operations Excellence
+
+**Objective:** Improve efficiency in clinical practice management while maintaining regulatory compliance.
+
+**Approach:**
+- Process mapping and workflow analysis
+- Systems implementation and staff training
+- Quality assurance protocols
+
+**Results:**
+- Streamlined appointment scheduling
+- Enhanced patient satisfaction  
+- Maintained 100% regulatory compliance
+
+---
+
+### Public Health Program Administration
+
+**Objective:** Operate efficiently within public health regulations and standards.
+
+**Approach:**
+- Implementation of standardized procedures
+- Staff coordination and accountability systems
+- Continuous improvement initiatives
+
+**Results:**
+- Improved operational efficiency
+- Enhanced service delivery quality
+- Strong compliance record
+
+---
+
+## Professional Development 
+
+- Continuous learning in business analytics and data interpretation
+- Application of strategic management principles to healthcare contexts
+- Development of analytical skills through coursework and practical experience
+
+---
+
+## Future Project Areas 
+
+- **Healthcare Data Analytics** - Performance measurement and KPI tracking
+- **Strategic Business Planning** - Healthcare organization strategic development
+- **Operational Efficiency** - Process improvement and lean operations initiatives
+- **Business Intelligence** - Decision support systems and analytics platforms

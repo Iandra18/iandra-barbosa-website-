@@ -1,0 +1,63 @@
+---
+title: Contact
+---
+
+## Get In Touch
+
+I'm always interested in connecting with professionals, exploring new opportunities, and having meaningful conversations about healthcare operations, business strategy, and analytics.
+
+---
+
+## Contact Information
+
+:::{.social-buttons}
+[✉️ Send Email](mailto:iandragbarbosa@gmail.com){.btn-primary} 
+[🔗 Connect on LinkedIn](https://www.linkedin.com/in/iandra-goncalves-barbosa-405191165){.btn-secondary target="_blank"}
+:::
+
+### Email
+📧 **[iandragbarbosa@gmail.com](mailto:iandragbarbosa@gmail.com)**
+
+### LinkedIn Profile
+🔗 **[linkedin.com/in/iandra-goncalves-barbosa-405191165](https://www.linkedin.com/in/iandra-goncalves-barbosa-405191165)**
+
+Connect with me on LinkedIn to stay updated on my professional journey and MBA achievements.
+
+### Location
+📍 **Burnaby / Vancouver, BC, Canada**
+
+---
+
+## Professional Interests
+
+I am particularly interested in opportunities and discussions related to:
+
+- 🏥 **Healthcare Operations & Management**
+- 📊 **Business Analytics & Performance Measurement**
+- 📈 **Strategic Planning & Organizational Development**
+- 🎯 **Data-Driven Decision Making**
+- ⚙️ **Operations Optimization & Process Improvement**
+- 👔 **Leadership & Organizational Strategy**
+
+---
+
+## How I Can Help
+
+- **Healthcare Operations Consulting** — 10+ years of clinical experience
+- **Business Strategy & Analytics** — MBA expertise in evidence-based decisions
+- **Operational Excellence** — Process improvement and efficiency optimization
+- **Healthcare Administration** — Clinical and operational management expertise
+
+---
+
+## Let's Connect
+
+Feel free to reach out via email or LinkedIn. I welcome:
+
+- Professional networking discussions
+- Collaboration opportunities
+- Knowledge sharing and mentorship
+- Career development conversations
+- Business strategy discussions
+
+Looking forward to connecting with you!

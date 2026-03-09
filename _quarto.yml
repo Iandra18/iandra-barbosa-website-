@@ -1,0 +1,36 @@
+project:
+  type: website
+  output-dir: docs
+
+website:
+  title: "Iandra Barbosa"
+  navbar:
+    background: light
+    search: false
+    logo: "logo.svg"
+    left:
+      - text: "Home"
+        href: index.qmd
+      - text: "Resume"
+        href: resume.qmd
+      - text: "Skills"
+        href: skills.qmd
+      - text: "Projects"
+        href: projects.qmd
+      - text: "Contact"
+        href: contact.qmd
+    right:
+      - icon: linkedin
+        href: https://www.linkedin.com/in/iandra-goncalves-barbosa-405191165
+      - icon: envelope
+        href: mailto:iandragbarbosa@gmail.com
+  page-footer:
+    center: "© 2026 Iandra Barbosa | Healthcare Operations | MBA Candidate"
+
+format:
+  html:
+    theme: cosmo
+    css: styles.css
+    toc: false
+    smooth-scroll: true
+    page-layout: full

@@ -1,0 +1,184 @@
+---
+title: "Resume — Iandra Barbosa"
+---
+
+```{=html}
+<div class="contact-info">
+  <p><strong>Contact:</strong> iandragbarbosa@gmail.com • +1 (604) 363-8937 • Burnaby, BC</p>
+</div>
+
+<div class="resume-section">
+  <div class="resume-card card">
+    <div class="card-header">
+      <h3>Professional Summary</h3>
+    </div>
+    <div class="card-body">
+      <p>Dental professional focused on instrument reprocessing, infection control, and clinical support. Practical experience operating autoclaves, ultrasonic cleaners, and chemical disinfection systems. Skilled in instrument organization, inventory management, and patient support. Currently pursuing an MBA to strengthen management, data analysis, and operational efficiency skills in healthcare settings.</p>
+    </div>
+  </div>
+</div>
+
+<div class="resume-section">
+  <div class="resume-card card">
+    <div class="card-header">
+      <h3>Professional Experience</h3>
+    </div>
+    <div class="card-body">
+
+      <div class="resume-item">
+        <h4>Sterilization Assistant / Chairside Assistant (Part-Time)</h4>
+        <p class="position">Burnaby Dental Group — Burnaby, BC</p>
+        <p class="date">Jul 29, 2025 – Present</p>
+        <ul>
+          <li>Responsible for sterilization, disinfection, and organization of instruments and clinical trays.</li>
+          <li>Operate and monitor autoclaves, ultrasonic cleaners, and chemical disinfection systems.</li>
+          <li>Provide chairside support when required; prepare and turnover operatories between patients.</li>
+          <li>Maintain accurate records of sterilization cycles and manage supply inventory.</li>
+          <li>Familiar with the Tracker dental management system (basic knowledge).</li>
+        </ul>
+        <p><em>Note: Currently progressing toward Certified Dental Assistant (CDA) certification — passed first exam.</em></p>
+      </div>
+
+      <div class="resume-item">
+        <h4>Co-Founder &amp; Dentist</h4>
+        <p class="position">MI Odontologia Funcional e Estética — Belo Horizonte, BR</p>
+        <p class="date">Feb 2020 – Dec 2023</p>
+        <ul>
+          <li>Managed instrument washing, sterilization, and disinfection using autoclaves and chemical methods.</li>
+          <li>Controlled inventory and restocking of sterilization materials and clinical supplies.</li>
+          <li>Delivered comprehensive dental care including endodontics, prosthodontics, and implant-supported restorations.</li>
+        </ul>
+      </div>
+
+      <div class="resume-item">
+        <h4>Dentist</h4>
+        <p class="position">Clínica Odontológica Sorriso em Forma — Belo Horizonte, BR</p>
+        <p class="date">Aug 2020 – Aug 2024</p>
+        <ul>
+          <li>Performed dental procedures while ensuring a safe and sterile environment.</li>
+          <li>Assisted with equipment maintenance and adherence to sterilization protocols.</li>
+        </ul>
+      </div>
+
+      <div class="resume-item">
+        <h4>General Dentist – Home Care Program</h4>
+        <p class="position">City Hall of Contagem — Contagem, BR</p>
+        <p class="date">2019 – 2021</p>
+        <ul>
+          <li>Provided home care dental services with emphasis on infection control and preparation/sterilization of instruments for visits.</li>
+        </ul>
+      </div>
+
+      <div class="resume-item">
+        <h4>General Dentist &amp; Instrument Reprocessing Technician</h4>
+        <p class="position">Various Dental Clinics — Belo Horizonte, BR</p>
+        <p class="date">2015 – 2024</p>
+        <ul>
+          <li>Processed instruments and ensured availability of sterile instruments for daily operations.</li>
+          <li>Performed handpiece and bur processing: cleaning, lubrication, and sterilization.</li>
+          <li>Ensured compliance with infection prevention protocols.</li>
+        </ul>
+      </div>
+
+    </div>
+  </div>
+</div>
+
+<div class="resume-section">
+  <div class="resume-card card">
+    <div class="card-header">
+      <h3>Education</h3>
+    </div>
+    <div class="card-body">
+
+      <div class="resume-item">
+        <h4>Master of Business Administration (MBA)</h4>
+        <p class="position">University Canada West (UCW), Vancouver, BC</p>
+        <p class="date">Expected 2026</p>
+      </div>
+
+      <div class="resume-item">
+        <h4>Bachelor of Dentistry</h4>
+        <p class="position">Faculdade de Estudos Administrativos, Belo Horizonte, BR</p>
+        <p class="date">Dec 2014</p>
+      </div>
+
+    </div>
+  </div>
+</div>
+
+<div class="resume-section">
+  <div class="resume-card card">
+    <div class="card-header">
+      <h3>Certifications &amp; Courses</h3>
+    </div>
+    <div class="card-body">
+      <ul>
+        <li>Postgraduate Certificate in Endodontics — Estação Ensino (2015–2017)</li>
+        <li>Course in Dental Prosthesis — Estação Ensino (2017–2018)</li>
+        <li>Course in Implant Prosthesis — I9 Dental Group (2019)</li>
+        <li>Course in Resin Veneers — PN CONCEPT (2020)</li>
+      </ul>
+    </div>
+  </div>
+</div>
+
+<div class="resume-section">
+  <div class="resume-card card">
+    <div class="card-header">
+      <h3>Key Skills</h3>
+    </div>
+    <div class="card-body">
+      <div class="resume-skills">
+        <span class="skill-tag">Instrument Reprocessing</span>
+        <span class="skill-tag">Sterilization</span>
+        <span class="skill-tag">Infection Control</span>
+        <span class="skill-tag">Autoclaves</span>
+        <span class="skill-tag">Ultrasonic Cleaners</span>
+        <span class="skill-tag">Chemical Disinfection</span>
+        <span class="skill-tag">Handpiece Processing</span>
+        <span class="skill-tag">Inventory Management</span>
+        <span class="skill-tag">Clinical Assistance</span>
+        <span class="skill-tag">Patient Care</span>
+        <span class="skill-tag">Organization</span>
+        <span class="skill-tag">Multitasking</span>
+        <span class="skill-tag">Teamwork</span>
+        <span class="skill-tag">Process Optimization</span>
+        <span class="skill-tag">Leadership</span>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="resume-section">
+  <div class="resume-card card">
+    <div class="card-header">
+      <h3>Languages</h3>
+    </div>
+    <div class="card-body">
+      <ul>
+        <li><strong>Portuguese</strong> — Native</li>
+        <li><strong>English</strong> — Intermediate</li>
+        <li><strong>French</strong> — Basic / Pre-intermediate</li>
+      </ul>
+    </div>
+  </div>
+</div>
+
+<div class="resume-section">
+  <div class="resume-card card">
+    <div class="card-header">
+      <h3>Professional Interests</h3>
+    </div>
+    <div class="card-body">
+      <ul>
+        <li>Healthcare operations and management</li>
+        <li>Business strategy and organizational development</li>
+        <li>Data-driven decision making and analytics</li>
+        <li>Process optimization and operational efficiency</li>
+        <li>Leadership and team coordination in healthcare settings</li>
+      </ul>
+    </div>
+  </div>
+</div>
+```
